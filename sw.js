@@ -39,6 +39,11 @@ let nuoPaskutinioTikrinimo = 0;
 // pakeitus versiją seni įrašai lieka gulėti negyvi — juos ir išmetam.
 let matytaDailesVersija = null;
 
+// Aplankai, kurių failai prašomi su dailės versija (`?v=`, žr.
+// ObjectArtManifest.objectArtUrl): objektai, 3D žuvys ir namo kambariai.
+const VERSIJUOTI_APLANKAI = ["/assets/objects/", "/assets/zuvys3d/", "/assets/namas/"];
+const arVersijuotas = (adresas) => VERSIJUOTI_APLANKAI.some((a) => adresas.includes(a));
+
 self.addEventListener("install", (event) => {
   // Naujas darbuotojas perima iš karto: `index.html` vis tiek imamas iš tinklo,
   // tad seno ir naujo turinio susimaišyti negali.
@@ -93,7 +98,7 @@ async function isvalykSenaDaile(cache, versija) {
   const raktai = await cache.keys();
   const trinam = [];
   for (const raktas of raktai) {
-    if (!raktas.url.includes("/assets/objects/")) continue;
+    if (!arVersijuotas(raktas.url)) continue;
     if (raktas.url.endsWith(`?v=${versija}`)) continue;
     trinam.push(cache.delete(raktas));
   }
@@ -224,7 +229,7 @@ self.addEventListener("fetch", (event) => {
 
   if (url.pathname.includes("/assets/") || /\.(png|jpg|jpeg|webp|svg|woff2?)$/.test(url.pathname)) {
     // Pamatę naują dailės versiją, senąją išmetam vienu ypu (žr. isvalykSenaDaile).
-    if (url.pathname.includes("/assets/objects/")) {
+    if (arVersijuotas(url.pathname)) {
       const versija = url.searchParams.get("v");
       if (versija && versija !== matytaDailesVersija) {
         event.waitUntil(caches.open(CACHE).then((cache) => isvalykSenaDaile(cache, versija)));
