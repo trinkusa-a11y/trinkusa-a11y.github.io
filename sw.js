@@ -40,8 +40,9 @@ let nuoPaskutinioTikrinimo = 0;
 let matytaDailesVersija = null;
 
 // Aplankai, kurių failai prašomi su dailės versija (`?v=`, žr.
-// ObjectArtManifest.objectArtUrl): objektai, 3D žuvys ir namo kambariai.
-const VERSIJUOTI_APLANKAI = ["/assets/objects/", "/assets/zuvys3d/", "/assets/namas/"];
+// ObjectArtManifest.objectArtUrl): objektai, 3D žuvys, 3D žvejybos meškerės ir
+// krantai, namo kambariai.
+const VERSIJUOTI_APLANKAI = ["/assets/objects/", "/assets/zuvys3d/", "/assets/zvejyba3d/", "/assets/namas/"];
 const arVersijuotas = (adresas) => VERSIJUOTI_APLANKAI.some((a) => adresas.includes(a));
 
 self.addEventListener("install", (event) => {
