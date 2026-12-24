@@ -1,0 +1,85 @@
+{
+ "plotis": 4096,
+ "aukstis": 2611,
+ "fonas": {
+  "x": 0,
+  "y": 377
+ },
+ "daiktai": {
+  "deze": {
+   "x": 1528,
+   "y": 1074,
+   "failas": "lieptas"
+  },
+  "kibiras": {
+   "x": 1973,
+   "y": 1166,
+   "failas": "lieptas"
+  },
+  "masalai": {
+   "x": 1840,
+   "y": 1040,
+   "failas": "lieptas"
+  },
+  "kedute": {
+   "x": 2053,
+   "y": 965,
+   "failas": "lieptas"
+  },
+  "valtis": {
+   "x": 1489,
+   "y": 754
+  }
+ },
+ "nendres": [
+  {
+   "x": 0,
+   "y": 455,
+   "saknis": 1066,
+   "failas": "lieptas"
+  },
+  {
+   "x": 337,
+   "y": 533,
+   "saknis": 950,
+   "failas": "lieptas"
+  },
+  {
+   "x": 775,
+   "y": 502,
+   "saknis": 868,
+   "failas": "lieptas"
+  },
+  {
+   "x": 1068,
+   "y": 511,
+   "saknis": 796,
+   "failas": "lieptas"
+  },
+  {
+   "x": 2780,
+   "y": 549,
+   "saknis": 805,
+   "failas": "lieptas"
+  },
+  {
+   "x": 2966,
+   "y": 484,
+   "saknis": 884,
+   "failas": "lieptas"
+  },
+  {
+   "x": 3331,
+   "y": 502,
+   "saknis": 971,
+   "failas": "lieptas"
+  },
+  {
+   "x": 3604,
+   "y": 541,
+   "saknis": 1083,
+   "failas": "lieptas"
+  }
+ ],
+ "priekis": 5.65
+}
