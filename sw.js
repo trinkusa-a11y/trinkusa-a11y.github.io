@@ -24,7 +24,7 @@ const CACHE = "mano-ukis-v1";
 // Dabar riba su gera atsarga viršija visų failų kiekį. Rankomis jos prižiūrėti
 // nebereikia: sena dailė išmetama ne pagal skaičių, o pagal VERSIJĄ (žr.
 // `isvalykSenaDaile`) — tai ir tikslu, ir pigu.
-const MAX_IRASU = 12000;
+const MAX_IRASU = 16000;
 
 // Kas kelintas įrašas tikrinam, ar neperžengta riba.
 //
