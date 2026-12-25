@@ -8,7 +8,11 @@
  "daiktai": {
   "valtis": {
    "x": 3012,
-   "y": 803
+   "y": 803,
+   "atspindys": {
+    "x": 3008,
+    "y": 893
+   }
   },
   "deze": {
    "x": 132,
@@ -27,7 +31,7 @@
   },
   "kibiras": {
    "x": 2982,
-   "y": 1294,
+   "y": 1295,
    "failas": "lieptas"
   },
   "kedute": {
@@ -39,50 +43,62 @@
  "nendres": [
   {
    "x": 0,
-   "y": 512,
-   "saknis": 1066,
+   "y": 358,
+   "saknis": 989,
+   "atspindys": {
+    "x": 0,
+    "y": 942
+   },
    "failas": "lieptas"
   },
   {
-   "x": 354,
-   "y": 513,
-   "saknis": 950,
+   "x": 756,
+   "y": 541,
+   "saknis": 814,
+   "atspindys": {
+    "x": 752,
+    "y": 797
+   },
    "failas": "lieptas"
   },
   {
-   "x": 762,
-   "y": 501,
-   "saknis": 868,
+   "x": 1124,
+   "y": 569,
+   "saknis": 735,
+   "atspindys": {
+    "x": 1127,
+    "y": 727
+   },
    "failas": "lieptas"
   },
   {
-   "x": 1092,
-   "y": 512,
-   "saknis": 796,
+   "x": 2830,
+   "y": 637,
+   "saknis": 895,
+   "atspindys": {
+    "x": 2840,
+    "y": 881
+   },
    "failas": "lieptas"
   },
   {
-   "x": 2775,
-   "y": 536,
-   "saknis": 805,
+   "x": 3072,
+   "y": 387,
+   "saknis": 791,
+   "atspindys": {
+    "x": 3070,
+    "y": 767
+   },
    "failas": "lieptas"
   },
   {
-   "x": 3021,
-   "y": 531,
-   "saknis": 884,
-   "failas": "lieptas"
-  },
-  {
-   "x": 3288,
-   "y": 491,
-   "saknis": 971,
-   "failas": "lieptas"
-  },
-  {
-   "x": 3644,
-   "y": 568,
-   "saknis": 1083,
+   "x": 3655,
+   "y": 721,
+   "saknis": 983,
+   "atspindys": {
+    "x": 3655,
+    "y": 962
+   },
    "failas": "lieptas"
   }
  ],
